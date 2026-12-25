@@ -2,6 +2,59 @@
 
 Semver. Los repos fijan `github:bryan56gm/harvis-standards#vX.Y.Z`.
 
+## 2.6.1 — 2026-12-25
+
+### Fixed
+
+- `package.json` vuelve a decir la versión publicada: se quedó en 2.4.1 mientras las etiquetas llegaban a 2.6.0.
+- El changelog cubre ahora de 2.2.0 a 2.6.0. El README apunta al estándar en su sitio actual.
+- Los tests pasan también en Windows, y los ficheros se guardan siempre con LF.
+
+## 2.6.0 — 2026-10-09
+
+### Added
+
+- `quality.yml` guarda la caché de compilación, no solo la de dependencias. Medido en un proyecto Next: de 7 min 51 s a 4 min 38 s.
+
+## 2.5.0 — 2026-09-25
+
+### Changed
+
+- La CI corre solo cuando el PR está listo, una vez, y nunca por documentación: `quality.yml` salta los borradores y la plantilla `ci.yml` escucha `ready_for_review`, cancela la ejecución anterior e ignora los cambios de docs.
+- `timeout-minutes: 15` corta un job colgado.
+
+## 2.4.1 — 2026-09-24
+
+### Fixed
+
+- El lint va a un hilo: cada hilo de ESLint con tipos ocupa unos 3,8 GB y el límite era la memoria, no los núcleos.
+
+## 2.4.0 — 2026-09-24
+
+### Changed
+
+- Lint, ciclos y tipos corren a la vez, con la salida agrupada al final.
+
+## 2.3.1 — 2026-09-24
+
+### Fixed
+
+- `--if-present` se pasa a pnpm (`pnpm run --if-present <script>`), no al script.
+
+## 2.3.0 — 2026-09-24
+
+### Added
+
+- Una opción que no existe falla en vez de ignorarse.
+- Opción `cycles`: los ciclos pueden comprobarse fuera del lint, en un paso propio.
+- Presupuesto de 5 minutos en `quality.yml`.
+
+## 2.2.0 — 2026-09-23
+
+### Added
+
+- `quality.yml` permite elegir dónde corre.
+
 ## 2.1.0 — 2026-09-07
 
 ### Added
