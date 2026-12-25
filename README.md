@@ -4,13 +4,13 @@
 vive el carril 0 del estándar de ingeniería de Bryan (HAR-0022). ESLint flat config
 componible por framework, una regla custom para Tailwind, Prettier, `tsconfig` base,
 plantillas (lefthook, commitlint, editorconfig, gitattributes, knip, renovate, CI) y
-un workflow reutilizable. El texto del estándar (el porqué) vive en el kernel de
-HARVIS, `knowledge/ref/REF-code.md`.
+un workflow reutilizable. El texto del estándar (el porqué) vive en la
+skill `estandar-codigo` del plugin `harvis` (repo privado `bryan56gm/harvis`).
 
 ## Uso
 
 ```bash
-pnpm add -D github:bryan56gm/harvis-standards#v2.0.0 eslint typescript-eslint prettier
+pnpm add -D github:bryan56gm/harvis-standards#v2.6.1 eslint typescript-eslint prettier
 ```
 
 ```js

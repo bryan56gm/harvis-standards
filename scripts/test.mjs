@@ -41,7 +41,7 @@ const eslint = new ESLint({
 });
 const results = await eslint.lintFiles(['src/**/*.{ts,tsx}']);
 const byFile = {};
-for (const r of results) byFile[path.relative(fixture, r.filePath)] = r.messages.map((m) => m.ruleId);
+for (const r of results) byFile[path.relative(fixture, r.filePath).split(path.sep).join('/')] = r.messages.map((m) => m.ruleId);
 const has = (f, rule) => (byFile[f] || []).includes(rule);
 
 expect(has('src/features/a/x.ts', '@typescript-eslint/no-explicit-any'), 'no-explicit-any en features/a/x.ts');
